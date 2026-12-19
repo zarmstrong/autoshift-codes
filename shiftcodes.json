@@ -6,11 +6,22 @@
       "attribution": "Data provided by https://mentalmars.com; Borderlands 4 supplements from Polygon, IGN and xsmashx88x",
       "permalink": "https://raw.githubusercontent.com/zarmstrong/autoshift-codes/main/shiftcodes.json",
       "generated": {
-        "human": "2026-12-19 18:25:31.603669+00:00"
+        "human": "2026-12-19 19:43:00.285737+00:00"
       },
-      "newcodecount": 96
+      "newcodecount": 0
     },
     "codes": [
+      {
+        "code": "JS63T-RRS5W-K6B35-T3TTJ-TJZWB",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "archived": "2026-12-19 17:42:59.934377+00:00",
+        "expires": "Dec 31, 2030",
+        "expired": false,
+        "reward": "Weapon Skin Local Flavor",
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
       {
         "code": "ZX6BJ-FKSHT-BB3J3-TBB3T-5KJFR",
         "type": "shift",
@@ -30,7 +41,7 @@
         "archived": "2026-12-17 17:42:59.154941+00:00",
         "expires": "Jan 27, 2027",
         "expired": false,
-        "reward": "Slay Ride Weapon Skin Golden Keys",
+        "reward": "Weapon Skin Bad Augury",
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
@@ -8083,17 +8094,6 @@
         "expires": "2026-04-10T03:00:06+00:00",
         "expired": true,
         "reward": "5 Gold Keys",
-        "link": "https://xsmashx88x.github.io/bl4shiftcodes/"
-      },
-      {
-        "code": "JS63T-RRS5W-K6B35-T3TTJ-TJZWB",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "archived": "2026-12-19 17:42:59.934377+00:00",
-        "expires": "Unknown",
-        "expired": false,
-        "reward": "Local Flavor Weapon Skin",
         "link": "https://xsmashx88x.github.io/bl4shiftcodes/"
       }
     ]
