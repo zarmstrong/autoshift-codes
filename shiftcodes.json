@@ -6,11 +6,22 @@
       "attribution": "Data provided by https://mentalmars.com; Borderlands 4 supplements from Polygon, IGN and xsmashx88x",
       "permalink": "https://raw.githubusercontent.com/zarmstrong/autoshift-codes/main/shiftcodes.json",
       "generated": {
-        "human": "2026-12-23 16:42:51.440529+00:00"
+        "human": "2026-12-23 19:43:00.815602+00:00"
       },
-      "newcodecount": 0
+      "newcodecount": 1
     },
     "codes": [
+      {
+        "code": "BH63J-KHS5C-5R3TW-T3TBJ-RWRRK",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "archived": "2026-12-23 19:42:55.594352+00:00",
+        "expires": "Dec 31, 2030",
+        "expired": false,
+        "reward": "Weapon Skin Electric Etch",
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
       {
         "code": "TSRTB-BSSWC-CR3TW-T3TBB-ZJFXH",
         "type": "shift",
